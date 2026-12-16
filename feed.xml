@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Boletín de la mañana</title>
+    <link>https://bestaaii.github.io/boletin/</link>
+    <atom:link href="https://bestaaii.github.io/boletin/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Las noticias del día en menos de cinco minutos: España, Europa, Colombia, el mundo, bolsa y tecnología. Narrado con voz sintética.</description>
+    <language>es-es</language>
+    <lastBuildDate>Wed, 16 Dec 2026 23:52:26 +0000</lastBuildDate>
+    <itunes:block>Yes</itunes:block>
+    <itunes:author>Boletín de la mañana</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://bestaaii.github.io/boletin/portada.jpg"/>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <item>
+      <title>Episodio de prueba · Jueves 17 de diciembre</title>
+      <description>&lt;p&gt;España: traspaso de poderes, caso Kitchen y despedida de Pasqual Maragall. Europa: Hernández de Cos presidirá el BCE y acuerdo comercial con la India. Colombia: sesiones extraordinarias y salario mínimo. Mundo: canje de prisioneros entre Rusia y Ucrania. Bolsa: MSCI World y ASML al cierre del 16 de diciembre; oro a las 00:01 del 17 de diciembre. Tecnología: la inteligencia artificial en el G20.&lt;/p&gt;&lt;p&gt;Fuentes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13739751.html&quot;&gt;elDiario.es: actualidad política&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.infobae.com/espana/2026/12/16/la-sentencia-del-caso-kitchen-enfrenta-al-psoe-y-a-luis-barcenas-por-el-posible-ingreso-en-prision-provisional-de-jorge-fernandez-diaz-y-francisco-martinez/&quot;&gt;Infobae: sentencia del caso Kitchen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.lamoncloa.gob.es/&quot;&gt;La Moncloa: refuerzo antiterrorista&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.eleconomista.es/economia/noticias/14037265/12/26/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-y-sera-el-primer-espanol-en-presidir-el-bce.html&quot;&gt;elEconomista: Hernández de Cos, presidente del BCE&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.infobae.com/america/agencias/2026/12/16/la-union-europea-e-india-sellan-su-acuerdo-de-libre-comercio-tras-19-anos-de-negociacion/&quot;&gt;EFE: acuerdo comercial entre la UE y la India&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://valenciaplaza.com/valenciaplaza/europa/la-ue-e-india-firman-un-historico-acuerdo-de-libre-comercio-que-esperan-entre-en-vigor-en-verano-de-2027&quot;&gt;Valencia Plaza / Europa Press: entrada en vigor del acuerdo con la India&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.noticiasrcn.com/colombia/gobierno-firma-decreto-que-convoca-sesiones-extraordinarias-en-el-congreso-para-debatir-ley-de-rescate-1092375&quot;&gt;Noticias RCN: sesiones extraordinarias en Colombia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.eltiempo.com/politica/abelardo-de-la-espriella/colombia-lo-logramos-tenemos-acuerdo-sobre-el-salario-minimo-para-2027-presidente-de-la-espriella-celebra-consenso-tras-tres-anos-por-decreto-3609611&quot;&gt;El Tiempo: salario mínimo de 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-16th-110015884.html&quot;&gt;Reuters, vía Yahoo: canje de prisioneros&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://es.marketscreener.com/cotizacion/indice/MSCI-WORLD-107361487/&quot;&gt;MarketScreener: MSCI World&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.abcbourse.com/cotation/ASMLn&quot;&gt;ABC Bourse: ASML&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.andorrano-joyeria.com/precio-del-oro&quot;&gt;Andorrano Joyería: precio del oro&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.eleconomista.es/flash/20261216/&quot;&gt;elEconomista: cierre del Ibex 35&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.yahoo.com/news/videos/ap-top-stories-december-16-102226873.html&quot;&gt;AP, vía Yahoo: cumbre del G20&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.infobae.com/america/agencias/2026/12/16/jueves-17-de-diciembre-de-2026-2030-gmt/&quot;&gt;EFE: comparecencia sobre la exportación de chips&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://eldespertador.substack.com/p/el-despertador-16-de-diciembre-2026&quot;&gt;El Despertador: Milei en el G20&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://bestaaii.github.io/boletin/episodios/2026-12-17-prueba.mp3" length="1763134" type="audio/mpeg"/>
+      <guid isPermaLink="false">boletin-2026-12-17-prueba</guid>
+      <pubDate>Wed, 16 Dec 2026 23:52:26 +0000</pubDate>
+      <itunes:duration>220</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
