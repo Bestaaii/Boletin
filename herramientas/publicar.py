@@ -18,7 +18,7 @@ from email.utils import format_datetime, parsedate_to_datetime
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-BASE = "https://bestaaii.github.io/boletin"
+BASE = "https://bestaaii.github.io/Boletin"
 TITULO = "Boletín de la mañana"
 DESCRIPCION = ("Las noticias del día en menos de cinco minutos: España, Europa, Colombia, "
                "el mundo, bolsa y tecnología. Narrado con voz sintética.")
