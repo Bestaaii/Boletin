@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-17",
+  "titulo": "Jueves 17 de diciembre",
+  "resumen": "España: primera reunión presencial del traspaso de poderes, negociación entre PP y Vox y presupuestos de Castilla y León. Europa: cumbre de apoyo a Ucrania y decisión de tipos del BCE. Colombia: sesiones extraordinarias y ruptura con Cuba y Nicaragua. Mundo: contrato petrolero en Venezuela y vista sobre el caso Maduro. Bolsa: MSCI World, ASML e Ibex 35 al cierre del 16 de diciembre; oro a las 07:31 del 17 de diciembre. Tecnología: Brasil acelera su ley de inteligencia artificial.",
+  "fuentes": [
+   [
+    "Valencia Noticias: reunión en la Moncloa",
+    "https://valencianoticias.com/cuando-sera-presidente-feijoo-y-que-papel-tendra-vox-en-el-nuevo-gobierno/"
+   ],
+   [
+    "EFE España: temas del día",
+    "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/"
+   ],
+   [
+    "EFE: hoy será noticia",
+    "https://www.infobae.com/espana/agencias/2026/12/16/hoy-sera-noticia-jueves-17-de-diciembre/"
+   ],
+   [
+    "Moncloa.com: presupuestos de Castilla y León",
+    "https://www.moncloa.com/2026/12/17/presupuestos-castilla-leon-2027-pp-vox-3488340"
+   ],
+   [
+    "EFE: cumbre de la Unión Europea",
+    "https://www.infobae.com/america/agencias/2026/12/17/la-ue-arropa-a-zelenski-y-pone-el-contrapunto-al-g20-que-marcaron-putin-y-trump/"
+   ],
+   [
+    "Herqles: alto el fuego en Ucrania",
+    "https://herqles.com/2026/12/17/cumbre-ue-alto-fuego-prestamo-ucrania/"
+   ],
+   [
+    "EFE Internacional: BCE y agenda del día",
+    "https://unitel.bo/noticias/agencias/jueves-17-de-diciembre-de-2026-0200-gmt-PF25571952"
+   ],
+   [
+    "Crónica del Quindío: Ley de Rescate Económico",
+    "https://cronicadelquindio.com/actualidad/colombia/gobierno-convoca-a-sesiones-extras-para-impulsar-la-ley-de-rescate-economico/"
+   ],
+   [
+    "Infobae Colombia: ruptura con Cuba y Nicaragua",
+    "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-aseguro-que-el-embajador-de-cuba-en-colombia-salio-del-pais-rumbo-a-caracas-venezuela/"
+   ],
+   [
+    "EFE, vía ABC Color: contrato de PDVSA con Repsol",
+    "https://www.abc.com.py/internacionales/"
+   ],
+   [
+    "EFE: vista del caso Maduro",
+    "https://unitel.bo/noticias/agencias/jueves-17-de-diciembre-de-2026-2030-gmt-FE25566377"
+   ],
+   [
+    "MarketScreener: MSCI World",
+    "https://es.marketscreener.com/cotizacion/indice/MSCI-WORLD-107361487/"
+   ],
+   [
+    "ABC Bourse: ASML",
+    "https://www.abcbourse.com/cotation/ASMLn"
+   ],
+   [
+    "Herqles: cierre del Ibex 35",
+    "https://herqles.com/2026/12/16/analisis-mercados-16-de-diciembre-de-2026/"
+   ],
+   [
+    "Andorrano Joyería: precio del oro",
+    "https://www.andorrano-joyeria.com/precio-del-oro"
+   ],
+   [
+    "Prensa Mercosur: ley de inteligencia artificial en Brasil",
+    "https://prensamercosur.org/2026/12/17/brasil-brasil-camara-aprova-urgencia-para-regular-ia-em-meio-a-acordo-que-usa-acervo-da-biblioteca-nacional-para-treinar-modelo-nacional/"
+   ]
+  ],
+  "bytes": 1685790,
+  "segundos": 211,
+  "publicado": "Thu, 17 Dec 2026 06:32:23 +0000"
+ },
+ {
   "id": "2026-12-17-prueba",
   "titulo": "Episodio de prueba · Jueves 17 de diciembre",
   "resumen": "España: traspaso de poderes, caso Kitchen y despedida de Pasqual Maragall. Europa: Hernández de Cos presidirá el BCE y acuerdo comercial con la India. Colombia: sesiones extraordinarias y salario mínimo. Mundo: canje de prisioneros entre Rusia y Ucrania. Bolsa: MSCI World y ASML al cierre del 16 de diciembre; oro a las 00:01 del 17 de diciembre. Tecnología: la inteligencia artificial en el G20.",
